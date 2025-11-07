@@ -1,0 +1,30 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Excel files (if not needed in repo)
+*.xlsx
+*.xls
+
+# Temporary files
+*.tmp
+*.log
+
+# 3D model source files (keep only if needed)
+*.zip
+
+# Node modules (if any)
+node_modules/
+
+# Environment files
+.env
+.env.local
+
