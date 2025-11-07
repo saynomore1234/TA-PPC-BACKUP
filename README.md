@@ -2,6 +2,35 @@
 
 A digital showcase of Philippine pop culture artifacts from the 2000s era, organized by categories: Cultural, Social, Economic, Political, and Environmental.
 
+🌐 **Live Website:** [View on GitHub Pages](https://YOUR_USERNAME.github.io/YOUR_REPO_NAME/)
+
+## Quick Start - Push to GitHub
+
+### Option 1: Use the PowerShell Script (Easiest)
+
+1. Open PowerShell in this directory
+2. Run: `.\push-to-github.ps1`
+3. Enter your GitHub repository URL when prompted
+4. Follow the on-screen instructions
+
+### Option 2: Manual Push
+
+1. Create a repository on GitHub (make it **Public**)
+2. Run these commands:
+
+```bash
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git branch -M main
+git push -u origin main
+```
+
+3. Enable GitHub Pages:
+   - Go to Repository → Settings → Pages
+   - Source: `main` branch, `/ (root)` folder
+   - Save
+
+See `GITHUB_SETUP.md` for detailed instructions.
+
 ## Features
 
 - **Category-based Navigation**: Filter artifacts by category (Cultural, Social, Economic, Political, Environmental)
